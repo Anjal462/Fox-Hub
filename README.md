@@ -2,7 +2,7 @@
 
 The thin base of Foxtech's platform. Fox Hub holds only what every module shares: identity, rights, keys, audit log, events and daily totals. Everything else (OrderBell, Cockpit, FoxZeit, FoxRoomy, Brain, Voice, ...) is a separate module with its own repo and its own data.
 
-Status: DRAFT. Core contract v0 is written, not yet frozen. No code yet.
+Status: DRAFT. Core contract v0 plus first database schema (migrations 0001 to 0003). Not frozen, not yet deployed to any Supabase project.
 
 ## Principles
 
@@ -19,7 +19,10 @@ Postgres on Supabase (EU region, row-level security on every table), Supabase Au
 ## Docs
 
 - [Core contract v0](docs/core-contract-v0.md): what a module builds against
+- [Contract review v0.1](docs/review-v0.1.md): what the schema settled, what is open
 - [Decisions](docs/decisions.md): independence rule, reuse-first, rights model, order of work
+- `supabase/migrations/`: schema, rights check, row-level security, role templates
+- `supabase/tests/`: isolation and rights tests (`PGHOST=... PGUSER=... supabase/tests/run.sh` on any Postgres 15+)
 
 ## Workflow
 

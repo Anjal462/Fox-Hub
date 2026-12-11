@@ -1,4 +1,4 @@
-# Core contract v0 (DRAFT, 11.12.2026)
+# Core contract v0 (DRAFT, 11.12.2026; precision notes in review-v0.1.md)
 
 The agreement between Fox Hub and every module. A developer builds against this page only. After tests it is tagged v1.0 and frozen: from then on only additions, never breaking changes (a breaking change = v2, run in parallel).
 
